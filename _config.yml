@@ -1,0 +1,6 @@
+title: Radowan's Agent
+description: Personal Gmail and Google Calendar automation for a single user.
+theme: minima
+header_pages:
+  - privacy.md
+
